@@ -1,3 +1,5 @@
+
+
 # LM-From-Scratch
 
 A comprehensive guide to building your own language model architecture from scratch.
@@ -24,7 +26,7 @@ While repositories like OpenAI's GPT-2 provide code for pre-training, they don't
 
 ## Getting Started
 
-Check out the documentation in the `doc-1` directory to begin your journey in building your own language model architecture.
+Check out the documentation in the `doc-1` directory to begin your journey in building your own language model architecture. A reference implementation is also available in `doc-2/code.py`.
 
 ## Contributing
 
